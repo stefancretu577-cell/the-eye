@@ -294,7 +294,7 @@ straight out of the package rather than unpacked to disk on every cold start.
 You need Android Studio and JDK 17.
 
 ```bash
-git clone https://github.com/yesyessington1-svg/the-eye.git
+git clone https://github.com/stefancretu577-cell/the-eye.git
 cd the-eye
 ```
 
