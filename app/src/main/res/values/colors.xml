@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draki Pink Hackathon palette. plum-tinted near-black rather than pure black so the cards have
+     something to sit on, and exactly one accent (hot magenta-pink, kept clear of the red-orange
+     hazard colour) so nothing competes with the hazard colour -->
+<resources>
+  <color name="bg">#0D0910</color>
+  <color name="surface">#17111A</color>
+  <color name="surface_high">#211822</color>
+  <color name="border">#33243A</color>
+  <color name="text">#FFF5FA</color>
+  <color name="text_muted">#A08A9A</color>
+  <color name="accent">#FF6AD5</color>
+  <color name="accent_dim">#4A1F3F</color>
+  <color name="hazard">#FF5C4D</color>
+  <color name="warn">#FFC24A</color>
+</resources>
